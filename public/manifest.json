@@ -1,0 +1,21 @@
+{
+  "name": "Harry's Grow Shop",
+  "short_name": "Harry's Grow Shop",
+  "description": "Create a modern, professional landing page for Harry's grow shop to showcase hydroponic and gardening products, build trust with customers, and drive sales both online and in-store",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
